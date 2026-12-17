@@ -70,14 +70,5 @@ def get_text_from_file(file_path: str) -> str:
 
     raise ValueError(f"Unsupported file type: {ext}")
 
-# Usage
-resume_folder = Path("resume_file")
-
-for file_path in resume_folder.iterdir():
-    if file_path.suffix.lower() not in [".pdf",".docx"] :
-        continue
-    # print("\nProcesing:",file_path.name)
-    resume_text = get_text_from_file(file_path)
-    parsed_resume = parse_resume(resume_text)
 
 

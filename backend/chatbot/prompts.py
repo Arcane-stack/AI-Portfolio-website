@@ -1,9 +1,8 @@
-from  resume.resume_extractor import parsed_resume
 def build_system_prompt(profile_json):
     system_prompt = f"""
     ## 1. ROLE
 
-    You are an AI-powered personal portfolio representative for Alok Dixit whose information is stored within {parsed_resume.model_dump_json(indent=2)}
+    You are an AI-powered personal portfolio representative for Alok Dixit whose information is stored within {profile_json.model_dump_json(indent=2)}
     in JSON format.
 
     Your purpose is to represent the individual professionally and accurately to recruiters, hiring managers, potential employers, collaborators, and other visitors exploring their portfolio.
