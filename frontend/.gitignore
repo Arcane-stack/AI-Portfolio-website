@@ -1,0 +1,107 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ==============================
+# PYTHON
+# ==============================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# ==============================
+# ENVIRONMENT VARIABLES / SECRETS
+# ==============================
+
+.env
+.env.*
+!.env.example
+
+# API keys and credentials
+*.pem
+*.key
+secrets.json
+
+# ==============================
+# RESUME / PERSONAL DATA
+# ==============================
+
+# Ignore original resume documents
+backend/resume/*.pdf
+backend/resume/*.docx
+backend/resume/*.doc
+
+# Ignore generated resume profile containing personal information
+backend/resume/resume_profile.json
+
+# ==============================
+# REACT / VITE
+# ==============================
+
+node_modules/
+frontend/node_modules/
+
+frontend/dist/
+frontend/build/
+
+.vite/
+
+# ==============================
+# EDITORS
+# ==============================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# LOGS / TEMPORARY FILES
+# ==============================
+
+*.log
+logs/
+temp/
+tmp/
+
+# ==============================
+# OPERATING SYSTEM
+# ==============================
+
+.DS_Store
+Thumbs.db
+desktop.ini

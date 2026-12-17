@@ -1,0 +1,21 @@
+
+fastapi
+uvicorn[standard]
+python-multipart
+
+# LLM
+groq
+
+# Environment variables
+python-dotenv
+
+# Data validation
+pydantic
+
+# PDF processing
+pymupdf
+
+# Word document processing
+python-docx
+supabase
+
